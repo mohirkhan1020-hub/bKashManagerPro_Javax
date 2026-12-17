@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Settings — Firebase &amp; Offline Backup"
+            android:textColor="@color/text_dark"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchBiometric"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/card_white"
+            android:paddingHorizontal="14dp"
+            android:text="Enable Fingerprint / Face ID"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvFirebaseStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:textColor="@color/live_green"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etFbApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@color/card_white"
+            android:hint="Firebase API Key"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/etFbDbUrl"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@color/card_white"
+            android:hint="Firebase Realtime Database URL"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/etFbAppId"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@color/card_white"
+            android:hint="Firebase App ID"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/etFbProjectId"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@color/card_white"
+            android:hint="Firebase Project ID"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnSaveFirebase"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/navy_admin"
+            android:text="Save &amp; Connect Firebase"
+            android:textColor="@color/card_white" />
+
+        <Button
+            android:id="@+id/btnExportJson"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/live_green"
+            android:text="JSON Offline Backup Export"
+            android:textColor="@color/card_white" />
+
+        <Button
+            android:id="@+id/btnImportJson"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/magenta_primary"
+            android:text="JSON Offline Backup Import"
+            android:textColor="@color/card_white" />
+
+        <Button
+            android:id="@+id/btnExportCsv"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/navy_admin"
+            android:text="CSV Excel Export"
+            android:textColor="@color/card_white" />
+
+        <Button
+            android:id="@+id/btnDeleteAllData"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/due_red"
+            android:text="Delete All Data"
+            android:textColor="@color/card_white" />
+
+        <Button
+            android:id="@+id/btnSwitchLogout"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:text="Switch Account / Logout" />
+    </LinearLayout>
+</ScrollView>
